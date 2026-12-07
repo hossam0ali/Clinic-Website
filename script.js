@@ -1,0 +1,1 @@
+const t=document.getElementById('toggle'),n=document.getElementById('nav');t.addEventListener('click',()=>n.classList.toggle('show'));n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('show')));document.getElementById('year').textContent=new Date().getFullYear();

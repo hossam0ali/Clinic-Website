@@ -1,0 +1,1 @@
+فك ضغط الملف وافتح فولدر ClinicSiteReady في VS Code. افتح index.html في Chrome أو استخدم إضافة Live Server. العنوان مؤقت لحين استلامه. تأكد من رقم الهاتف قبل النشر. الصور في assets، محتوى الموقع في index.html، التصميم في style.css.
